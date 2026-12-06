@@ -27,8 +27,8 @@ Architecture notes and hands-on reimplementations of Transformer, GPT, ViT, CLIP
 
 ### Generative Models
 
-- [ ] DDPM
-- [ ] [Flow Matching](/04_flow_matching), 2022.10
+- [ ] [DDPM](/04_ddpm)
+- [ ] [Flow Matching](/05_flow_matching), 2022.10
 
 ### Robot Policies
 
